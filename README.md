@@ -1,4 +1,3 @@
-
 # NeuroAI — Brain Tumor MRI Classification & Grad-CAM Portal
 
 Full-stack clinical research prototype built with **FastAPI**, **PyMongo (MongoDB)**, **TensorFlow / Keras (EfficientNetB0)**, **OpenCV**, and **React + Vite + Tailwind CSS**.
